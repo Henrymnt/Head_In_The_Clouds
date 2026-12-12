@@ -1,2 +1,3 @@
-# p5.play-boilerplate
-Boiler plate for p5.play
+# Head In the Clouds
+
+A small project I worked on for the FBLA State Video Game Challenge event
